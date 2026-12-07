@@ -12,6 +12,13 @@ grade the retrieval against.
 **The part worth your time is [evaluation](#evaluation).** Building a RAG pipeline is a
 weekend. Knowing whether it retrieves the right thing is the part most of them skip.
 
+**What it found.** On 98 real exam questions, 86 of them answerable from the syllabus: BM25
+alone ranks the right syllabus area first for 80 of the 86 (93%). Gemini embeddings beat it
+only narrowly there (81–84 of 86), but widely on knowing when not to answer: their top-1 score
+separates the 12 unanswerable questions at an AUC of 0.96–0.99, against 0.70 for BM25. Rank
+fusion, the best ranker, throws that signal away (AUC 0.79). The tables are in
+[Results](#results).
+
 ---
 
 ## The pipeline
